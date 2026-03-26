@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<project name="nbody" default="run" basedir=".">
+    <description>Script de compilation, de lancement et de génération automatique avec Ant.</description>
+    
+    <!-- 
+    
+    Définitions des différentes propriétés à utiliser
+    
+    runs.nbody : c'est pour automatiser la création d'un dossier horodaté qui contiendra les résultats produits à chaque execution d'une simulation.
+
+    logs.nbody : propriété pour l'automatisation du journal de suivi de chaque execution.
+
+    output.nbody : pour le repertoire output.
+    
+    --> 
+    <property name="src.nbody" value="src"/>
+    <property name="build.nbody" value="build"/>
+    <property name="lib.nbody" value="lib"/>
+    <property name="dist.nbody" value="dist"/>
+    <property name="doc.nbody" value="doc"/>
+    <property name="output.nbody" value="output"/>
+    <property name="runs.nbody" value="${output.nbody}/runs"/>
+    <property name="logs.nbody" value="${output.nbody}/logs"/>
+    
+
+
+    <!--Définitions des Targets-->
+    
+    <target name="clean" description="Permet de nettoyer le projet">
+        <echo message="Suppression des fichiers inutiles(fichiers compilés, javadoc...)"/>
+        <delete dir="${build.nbody}"/>
+        <delete dir="${dist.nbody}"/>
+        <delete dir="${doc.nbody}"/>
+        <!--<delete dir="${output.nbody}"/> Ne pas toucher-->
+        <echo message="NETTOYAGE TERMINÉE !! Suppression des repertoires, Build, dist et doc."/>
+    </target>
+
+
+
+    <target name="compile" description="Compilation des fichiers sources" >
+        <echo message="compilation des fichiers sources en cours..."/>
+        <mkdir dir="${build.nbody}" />
+        <javac srcdir="${src.nbody}" destdir="${build.nbody}" includeantruntime="false" release="21">
+           <classpath>
+                <fileset dir="${lib.nbody}" includes="**/*.jar"/>
+            </classpath>
+        </javac>
+        <echo message="COMPILATION TERMINÉE"/>
+    </target>
+
+
+
+    <target name="prepare-output" description="ce script crée les dossiers runs et logs dans le répertoire output">
+        <mkdir dir="${runs.nbody}"/>
+        <mkdir dir="${logs.nbody}"/>
+    </target>
+
+
+
+    <target name="dist" depends="compile" description="Pour la génération du jar">
+        <echo message="GÉNÉRATION DE LA DISTRIBUTION EN COURS..."/>
+        <mkdir dir="${dist.nbody}" />
+        
+        <jar jarfile="${dist.nbody}/nbody.jar" basedir="${build.nbody}">
+            <manifest>
+                <attribute name="Main-Class" value="nbody.Main"/>
+            </manifest>    
+        </jar>
+        <echo message="GENERATION DE LA DISTRIBUTION JAR TERMINÉ."/>
+    </target>
+
+
+
+    <target name="run" depends="dist, prepare-output" description="Pour l'execution du programme">
+        <echo message="LANCEMENT DU PROGRAMME RUN EN COURS..."/>
+        <echo message="LANCEMENT DU JAR EN COURS..."/>
+
+        <java fork="true" classname="nbody.Main">
+        <sysproperty key="log.directory" value="${logs.nbody}"/> <!-- Transmettre la variable du dossier de log au java -->
+            <classpath>
+                <pathelement path="${build.nbody}"/>
+                <pathelement path="${dist.nbody}/nbody.jar"/>
+                <fileset dir="lib" includes="**/*.jar"/>
+            </classpath>
+        </java>
+
+        <echo message="LANCEMENT TERMINÉE"/>
+    </target>
+
+    
+    
+    <target name="javadoc" description="Géneration de la javadoc">
+        <echo message="LANCEMENT DU PROGRAMME DE GENERATION DE LA JAVADOC EN COURS..."/>
+        <mkdir dir="${doc.nbody}" />
+        
+        <javadoc destdir="${doc.nbody}" sourcepath="${src.nbody}" packagenames="nbody.*" author="true" version="true" use="true" windowtitle="Documentation du problème à N corps">
+            <classpath>
+                <fileset dir="${lib.nbody}" includes="**/*.jar"/>
+            </classpath>
+        </javadoc>
+        <echo message="JAVADOC DONE"/>
+    </target>
+
+
+
+</project>

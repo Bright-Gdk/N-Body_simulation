@@ -1,0 +1,2746 @@
+Mar 25, 2026 8:33:46 PM nbody.Main setupLogger
+INFO: ---NOUVELLE SIMULATION LANCÉE ---
+Mar 25, 2026 8:33:46 PM nbody.sim.algos.NaiveAlgorithm <init>
+INFO: Algo Naïf initialisé avec G = 6.6743E-11 et epsilon = 1.0E-9
+Mar 25, 2026 8:33:46 PM nbody.sim.SimulationNbody <init>
+INFO: Simulation initialisé avec l'algorithme : Algo Naïf
+Mar 25, 2026 8:33:46 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:46 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 5151
+Mar 25, 2026 8:33:46 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:46 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 10302
+Mar 25, 2026 8:33:46 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:46 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 15453
+Mar 25, 2026 8:33:46 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:46 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 20604
+Mar 25, 2026 8:33:46 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:46 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 25755
+Mar 25, 2026 8:33:46 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:46 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 30906
+Mar 25, 2026 8:33:46 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:46 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 36057
+Mar 25, 2026 8:33:46 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:46 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 41208
+Mar 25, 2026 8:33:46 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:46 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 46359
+Mar 25, 2026 8:33:46 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:46 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 51510
+Mar 25, 2026 8:33:46 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:46 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 56661
+Mar 25, 2026 8:33:46 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:46 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 61812
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 66963
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 72114
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 77265
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 82416
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 87567
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 92718
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 97869
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 103020
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 108171
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 113322
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 118473
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 123624
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 128775
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 133926
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 139077
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 144228
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 149379
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 154530
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 159681
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 164832
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 169983
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 175134
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 180285
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 185436
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 190587
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 195738
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 200889
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 206040
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 211191
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 216342
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 221493
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 226644
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 231795
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 236946
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 242097
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 247248
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 252399
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 257550
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:47 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 262701
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 267852
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 273003
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 278154
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 283305
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 288456
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 293607
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 298758
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 303909
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 309060
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 314211
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 319362
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 324513
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 329664
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 334815
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 339966
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 345117
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 350268
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 355419
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 360570
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 365721
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 370872
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 376023
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 381174
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 386325
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 391476
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 396627
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 401778
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 406929
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 412080
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 417231
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 422382
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 427533
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 432684
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 437835
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 442986
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 448137
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 453288
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 458439
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:48 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 463590
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 468741
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 473892
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 479043
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 484194
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 489345
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 494496
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 499647
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 504798
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 509949
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 515100
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 520251
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 525402
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 530553
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 535704
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 540855
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 546006
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 551157
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 556308
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 561459
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 566610
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 571761
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 576912
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 582063
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 587214
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 592365
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 597516
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 602667
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 607818
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 612969
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 618120
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 623271
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 628422
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 633573
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 638724
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 643875
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 649026
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 654177
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 659328
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:49 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 664479
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 669630
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 674781
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 679932
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 685083
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 690234
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 695385
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 700536
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 705687
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 710838
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 715989
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 721140
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 726291
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 731442
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 736593
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 741744
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 746895
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 752046
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 757197
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 762348
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 767499
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 772650
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 777801
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 782952
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 788103
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 793254
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 798405
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 803556
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 808707
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 813858
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 819009
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 824160
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 829311
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 834462
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 839613
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 844764
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 849915
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 855066
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 860217
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 865368
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:50 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 870519
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 875670
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 880821
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 885972
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 891123
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 896274
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 901425
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 906576
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 911727
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 916878
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 922029
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 927180
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 932331
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 937482
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 942633
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 947784
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 952935
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 958086
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 963237
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 968388
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 973539
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 978690
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 983841
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 988992
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 994143
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 999294
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1004445
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1009596
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1014747
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1019898
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1025049
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1030200
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1035351
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1040502
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1045653
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1050804
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1055955
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1061106
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1066257
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1071408
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:51 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1076559
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1081710
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1086861
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1092012
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1097163
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1102314
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1107465
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1112616
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1117767
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1122918
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1128069
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1133220
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1138371
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1143522
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1148673
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1153824
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1158975
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1164126
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1169277
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1174428
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1179579
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1184730
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1189881
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1195032
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1200183
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1205334
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1210485
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1215636
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1220787
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1225938
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1231089
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1236240
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1241391
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1246542
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1251693
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1256844
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1261995
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1267146
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1272297
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:52 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1277448
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1282599
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1287750
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1292901
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1298052
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1303203
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1308354
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1313505
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1318656
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1323807
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1328958
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1334109
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1339260
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1344411
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1349562
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1354713
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1359864
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1365015
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1370166
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1375317
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1380468
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1385619
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1390770
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1395921
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1401072
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1406223
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1411374
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1416525
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1421676
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1426827
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1431978
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1437129
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1442280
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1447431
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1452582
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1457733
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1462884
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1468035
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1473186
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1478337
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:53 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1483488
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1488639
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1493790
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1498941
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1504092
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1509243
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1514394
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1519545
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1524696
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1529847
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1534998
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1540149
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1545300
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1550451
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1555602
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1560753
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1565904
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1571055
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1576206
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1581357
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1586508
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1591659
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1596810
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1601961
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1607112
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1612263
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1617414
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1622565
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1627716
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1632867
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1638018
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1643169
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1648320
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1653471
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1658622
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1663773
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1668924
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1674075
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1679226
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1684377
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:54 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1689528
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1694679
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1699830
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1704981
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1710132
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1715283
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1720434
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1725585
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1730736
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1735887
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1741038
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1746189
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1751340
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1756491
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1761642
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1766793
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1771944
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1777095
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1782246
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1787397
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1792548
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1797699
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1802850
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1808001
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1813152
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1818303
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1823454
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1828605
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1833756
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1838907
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1844058
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1849209
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1854360
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1859511
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1864662
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1869813
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1874964
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1880115
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1885266
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1890417
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:55 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1895568
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1900719
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1905870
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1911021
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1916172
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1921323
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1926474
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1931625
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1936776
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1941927
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1947078
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1952229
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1957380
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1962531
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1967682
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1972833
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1977984
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1983135
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1988286
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1993437
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 1998588
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2003739
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2008890
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2014041
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2019192
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2024343
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2029494
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2034645
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2039796
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2044947
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2050098
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2055249
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2060400
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2065551
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2070702
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2075853
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2081004
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2086155
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2091306
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2096457
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:56 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2101608
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2106759
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2111910
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2117061
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2122212
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2127363
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2132514
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2137665
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2142816
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2147967
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2153118
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2158269
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2163420
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2168571
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2173722
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2178873
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2184024
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2189175
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2194326
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2199477
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2204628
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2209779
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2214930
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2220081
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2225232
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2230383
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2235534
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2240685
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2245836
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2250987
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2256138
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2261289
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2266440
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2271591
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2276742
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2281893
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2287044
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2292195
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2297346
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2302497
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:57 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2307648
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2312799
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2317950
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2323101
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2328252
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2333403
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2338554
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2343705
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2348856
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2354007
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2359158
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2364309
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2369460
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2374611
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2379762
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2384913
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2390064
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2395215
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2400366
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2405517
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2410668
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2415819
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2420970
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2426121
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2431272
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2436423
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2441574
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2446725
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2451876
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2457027
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2462178
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2467329
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2472480
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2477631
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2482782
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2487933
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2493084
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2498235
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2503386
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2508537
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:58 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2513688
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2518839
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2523990
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2529141
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2534292
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2539443
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2544594
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2549745
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2554896
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2560047
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2565198
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2570349
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2575500
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2580651
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2585802
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2590953
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2596104
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2601255
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2606406
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2611557
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2616708
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2621859
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2627010
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2632161
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2637312
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2642463
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2647614
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2652765
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2657916
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2663067
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2668218
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2673369
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2678520
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2683671
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2688822
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2693973
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2699124
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2704275
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2709426
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2714577
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:33:59 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2719728
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2724879
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2730030
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2735181
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2740332
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2745483
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2750634
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2755785
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2760936
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2766087
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2771238
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2776389
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2781540
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2786691
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2791842
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2796993
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2802144
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2807295
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2812446
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2817597
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2822748
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2827899
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2833050
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2838201
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2843352
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2848503
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2853654
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2858805
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2863956
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2869107
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2874258
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2879409
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2884560
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2889711
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2894862
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2900013
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2905164
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2910315
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2915466
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2920617
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:00 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2925768
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2930919
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2936070
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2941221
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2946372
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2951523
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2956674
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2961825
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2966976
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2972127
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2977278
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2982429
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2987580
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2992731
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 2997882
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3003033
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3008184
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3013335
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3018486
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3023637
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3028788
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3033939
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3039090
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3044241
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3049392
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3054543
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3059694
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3064845
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3069996
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3075147
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3080298
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3085449
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3090600
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3095751
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3100902
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3106053
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3111204
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3116355
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3121506
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:01 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3126657
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3131808
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3136959
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3142110
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3147261
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3152412
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3157563
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3162714
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3167865
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3173016
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3178167
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3183318
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3188469
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3193620
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3198771
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3203922
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3209073
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3214224
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3219375
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3224526
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3229677
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3234828
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3239979
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3245130
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3250281
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3255432
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3260583
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3265734
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3270885
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3276036
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3281187
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3286338
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3291489
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3296640
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3301791
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3306942
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3312093
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3317244
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3322395
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3327546
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:02 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3332697
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3337848
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3342999
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3348150
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3353301
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3358452
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3363603
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3368754
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3373905
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3379056
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3384207
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3389358
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3394509
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3399660
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3404811
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3409962
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3415113
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3420264
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3425415
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3430566
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3435717
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3440868
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3446019
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3451170
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3456321
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3461472
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3466623
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3471774
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3476925
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3482076
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3487227
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3492378
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3497529
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3502680
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3507831
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3512982
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3518133
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3523284
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Début du calcul des forces pour 102 corps.
+Mar 25, 2026 8:34:03 PM nbody.sim.algos.NaiveAlgorithm computeForce
+INFO: Calcul des forces terminé. Nombre total d'interactions : 3528435
