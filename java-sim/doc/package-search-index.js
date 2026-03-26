@@ -1,1 +1,0 @@
-packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html","k":"18"},{"l":"nbody"},{"l":"nbody.model"},{"l":"nbody.sim"},{"l":"nbody.sim.algos"},{"l":"nbody.sim.init"},{"l":"nbody.sim.integrator"},{"l":"nbody.sim.metrics"},{"l":"nbody.sim.output"},{"l":"nbody.sim.spatial"},{"l":"nbody.utils"}];updateSearchResults();
