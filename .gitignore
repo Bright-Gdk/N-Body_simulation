@@ -1,0 +1,19 @@
+#Ignorance des répertoires build, doc et dist 
+#Le repertoire dist ne doit être remis qu'a la fin du projet.
+
+# Repertoire java à ignorer pour le moment.
+
+# répertoire de stockage des fichiers .class
+java-sim/build/
+
+# répertoire environnement virtuel python
+python-analysis/venv
+
+
+# Nous ignorons ces 2 ci-dessous car, etant données que les simulations peuvent etre nombreuses, nous ne voulons pas polluer le depôt. On laisse le choix à l'user de lancer les simulations sur sa propre machine.
+# repertoire des fichiers résultats
+results/
+
+# repertoire des outputs
+
+java-sim/output/
